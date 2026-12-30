@@ -20,7 +20,7 @@ header nav a { padding-block: .6rem; }
 header nav a:hover { color: var(--marrom); text-decoration: underline; text-underline-offset: .35em; }
 
 .abertura { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; padding: 3.5rem var(--lado); }
-.abertura img { width: 100%; height: clamp(26rem, 66vh, 38rem); object-fit: cover; object-position: 30% 20%; border-radius: 1rem; }
+.abertura img { width: 100%; height: clamp(26rem, 66vh, 38rem); object-fit: cover; object-position: 50% 0; border-radius: 1rem; }
 h1 { font-size: clamp(2.3rem, 1.4rem + 2.9vw, 3.9rem); line-height: 1.06; }
 .abertura p { max-width: 30rem; margin: 1.4rem 0 1.9rem; font-size: 1.2rem; color: #54483f; }
 .abertura small { display: block; margin-top: 1rem; font-size: 1rem; color: #54483f; }
@@ -55,7 +55,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .7
   header { justify-content: space-between; }
   header nav { display: none; }
   .abertura { grid-template-columns: 1fr; gap: 1.5rem; padding-top: 1.25rem; padding-bottom: 3rem; }
-  .abertura img { order: -1; height: 19rem; object-position: 0 18%; }
+  .abertura img { order: -1; height: 21rem; object-position: 50% 8%; }
   .abertura p { margin: .9rem 0 1.25rem; font-size: 1.0625rem; }
   .grande { width: 100%; }
   .listas, .consulta { grid-template-columns: 1fr; gap: 2.5rem; }

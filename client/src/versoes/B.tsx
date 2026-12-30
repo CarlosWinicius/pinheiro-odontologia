@@ -1,6 +1,5 @@
 import logo from "@/assets/logo-escuro.webp";
-import sala600 from "@/assets/sala-600.webp";
-import sala880 from "@/assets/sala-880.webp";
+import estudio from "@/assets/abertura-celular-900.webp";
 import retrato720 from "@/assets/retrato-720.webp";
 import Insta from "./Insta";
 import { CIDADES, CRO, MAPA, ROSTO, SORRISO, TELEFONE, whatsapp, type Item } from "@/dados";
@@ -43,7 +42,7 @@ export default function B() {
             </div>
             <small>{CRO}. Atendimento com hora marcada.</small>
           </div>
-          <img src={sala880} srcSet={`${sala600} 600w, ${sala880} 880w`} sizes="(max-width: 799px) 100vw, 45vw" alt="Dra. Meiryanne no consultório, de vestido vinho" width={880} height={908} fetchPriority="high" />
+          <img src={estudio} alt="Dra. Meiryanne Pinheiro em estúdio, de blazer bege" width={900} height={1023} fetchPriority="high" />
         </section>
 
         <section id="tratamentos" className="tratamentos">
