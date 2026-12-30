@@ -6,6 +6,8 @@ import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
 import { metaImagesPlugin } from "./vite-plugin-meta-images";
 
 export default defineConfig({
+  // Caminhos relativos: o site funciona na raiz de um domínio ou em usuario.github.io/projeto/
+  base: "./",
   plugins: [
     react(),
     runtimeErrorOverlay(),
