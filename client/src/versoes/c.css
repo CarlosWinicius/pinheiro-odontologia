@@ -62,11 +62,21 @@ footer { padding-block: 2.5rem; font-size: 1.0625rem; }
 .credito a { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; text-decoration: underline; text-underline-offset: .3em; }
 
 /* Antes e depois */
+.casos-topo { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; }
+.casos-topo p { max-width: 36rem; margin-top: .75rem; }
+.setas { display: flex; gap: .5rem; flex: none; }
+.setas button { display: grid; place-items: center; width: 3rem; height: 3rem; border: 1px solid currentColor; border-radius: 99px; cursor: pointer; }
+.setas button:disabled { opacity: .35; cursor: default; }
+.trilho { display: flex; gap: clamp(1rem, 2.5vw, 2rem); margin-top: 2.25rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none;  }
+.trilho::-webkit-scrollbar { display: none; }
+.trilho li { flex: 0 0 min(34rem, 88%); scroll-snap-align: start; }
+.trilho h3 { margin-top: 1rem; }
 .par { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
-.par img { display: block; width: 100%; height: auto; }
+.par img { display: block; width: 100%; height: auto; aspect-ratio: 538/790; object-fit: cover; }
 .par figcaption { padding-top: .5rem; font-size: 1rem; }
-.casos-lista { display: grid; gap: 3.5rem; margin-top: 2.25rem; }
+.casos h2 { margin-bottom: 0; }
 .par figcaption { color: var(--rosado); }
-.caso-texto { margin-top: 1rem; }
 .casos h3 { font-size: 1.5rem; font-weight: 500; }
-.caso-texto p { color: #d9cdc4; }
+.trilho p { color: #d9cdc4; }
+.setas button:not(:disabled):hover { background: var(--texto); color: var(--fundo); }
+@media (max-width: 599px) { .setas { display: none; } }

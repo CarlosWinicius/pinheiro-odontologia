@@ -90,21 +90,26 @@ header { gap: 1.5rem; }
 @media (max-width: 799px) { .credito { flex-basis: auto; } }
 
 /* Antes e depois */
+.casos-topo { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.5rem; }
+.casos-topo p { max-width: 36rem; margin-top: .75rem; }
+.setas { display: flex; gap: .5rem; flex: none; }
+.setas button { display: grid; place-items: center; width: 3rem; height: 3rem; border: 1px solid currentColor; border-radius: .6rem; cursor: pointer; }
+.setas button:disabled { opacity: .35; cursor: default; }
+.trilho { display: flex; gap: clamp(1rem, 2.5vw, 2rem); margin-top: 2.25rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; margin-right: calc(-1 * var(--lado)); padding-right: var(--lado); scroll-padding-left: 0; }
+.trilho::-webkit-scrollbar { display: none; }
+.trilho li { flex: 0 0 min(44rem, 88%); scroll-snap-align: start; }
+.trilho h3 { margin-top: 1rem; }
 .par { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
-.par img { display: block; width: 100%; height: auto; }
+.par img { display: block; width: 100%; height: auto; aspect-ratio: 538/790; object-fit: cover; }
 .par figcaption { padding-top: .5rem; font-size: 1rem; }
-.casos { padding: 5.5rem var(--lado) 0; }
-.casos > p { max-width: 40rem; margin-top: .75rem; color: #54483f; }
-.casos-lista { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 2.5rem; }
-.par img { aspect-ratio: 538/790; object-fit: cover; }
+.casos { padding: 5.5rem var(--lado) 0; overflow: hidden; }
+.casos-topo p, .trilho p { color: #54483f; }
 .par figure:first-child img { border-radius: 1rem 0 0 1rem; }
 .par figure:last-child img { border-radius: 0 1rem 1rem 0; }
-.caso-texto { margin-top: 1rem; }
 .casos h3 { font-size: 1.4rem; }
-.caso-texto p { color: #54483f; }
-@media (max-width: 799px) {
-  .casos { padding-top: 3.5rem; }
-  .casos-lista { grid-template-columns: 1fr; gap: 2.5rem; }
-}
+.setas button { border-color: var(--marrom); color: var(--marrom); }
+.setas button:not(:disabled):hover { background: var(--marrom); color: #fff; }
+@media (max-width: 799px) { .casos { padding-top: 3.5rem; } }
 header nav a { white-space: nowrap; }
 @media (max-width: 999px) { header nav a[href="#casos"] { display: none; } }
+@media (max-width: 599px) { .setas { display: none; } }
