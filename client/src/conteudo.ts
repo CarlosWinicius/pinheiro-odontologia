@@ -1,6 +1,6 @@
 // Textos e dados do site. Para mudar um tratamento, uma cidade ou um link, edite aqui.
 
-export const LINK_AGENDAR = "https://bit.ly/atendimentomeiryanne";
+export const LINK_AGENDAR = "https://wa.me/5587991880698";
 export const INSTAGRAM = "https://www.instagram.com/drameiryannepinheiro/";
 export const CRO = "CRO-PE 13043";
 export const CHAT_URL =

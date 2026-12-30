@@ -41,6 +41,11 @@ export default defineConfig({
   build: {
     outDir: path.resolve(import.meta.dirname, "dist/public"),
     emptyOutDir: true,
+    rollupOptions: {
+      input: ["index.html", "versao-a/index.html", "versao-b/index.html", "versao-c/index.html"].map(
+        (arquivo) => path.resolve(import.meta.dirname, "client", arquivo),
+      ),
+    },
   },
   server: {
     host: "0.0.0.0",

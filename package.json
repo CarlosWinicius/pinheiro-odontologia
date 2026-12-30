@@ -12,7 +12,10 @@
     "db:push": "drizzle-kit push"
   },
   "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
     "@fontsource-variable/jost": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.0",
     "@jridgewell/trace-mapping": "^0.3.25",
     "@n8n/chat": "^1.4.0",
     "connect-pg-simple": "^10.0.0",
