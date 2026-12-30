@@ -58,5 +58,5 @@ footer { padding-block: 2.5rem; font-size: 1.0625rem; }
 .coluna .acoes { margin-top: 2rem; }
 .acoes .botao { margin-top: 0; }
 
-.credito { flex-basis: 100%; font-size: 1rem; }
-.credito a { display: inline-block; padding-block: .5rem; text-decoration: underline; text-underline-offset: .3em; }
+.credito { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .6rem; flex-basis: 100%; max-width: none; font-size: 1rem; }
+.credito a { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; text-decoration: underline; text-underline-offset: .3em; }

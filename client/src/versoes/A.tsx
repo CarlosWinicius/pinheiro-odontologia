@@ -4,6 +4,7 @@ import abertura1600 from "@/assets/abertura-1600.webp";
 import abertura2600 from "@/assets/abertura-2600.webp";
 import aberturaCelular from "@/assets/abertura-celular-900.webp";
 import consultorio from "@/assets/consultorio-988.webp";
+import Credito from "./Credito";
 import Insta from "./Insta";
 import { CIDADES, CRO, INSTAGRAM, MAPA, ROSTO, SORRISO, whatsapp } from "@/dados";
 
@@ -72,7 +73,7 @@ export default function A() {
         <img src={logoClaro} alt="" width={640} height={159} loading="lazy" />
         <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
         <Insta texto="@drameiryannepinheiro" />
-        <p className="credito">Desenvolvido por <a href="https://www.instagram.com/winicius.dev/" target="_blank" rel="noopener">Winicius.dev</a></p>
+        <Credito />
       </footer>
     </>
   );

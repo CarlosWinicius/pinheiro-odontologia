@@ -2,6 +2,7 @@ import logoClaro from "@/assets/logo-claro.webp";
 import perfil640 from "@/assets/perfil-640.webp";
 import perfil1600 from "@/assets/perfil-1600.webp";
 import consultorio from "@/assets/consultorio-988.webp";
+import Credito from "./Credito";
 import Insta from "./Insta";
 import { CIDADES, CRO, MAPA, ROSTO, SORRISO, whatsapp } from "@/dados";
 
@@ -57,7 +58,7 @@ export default function C() {
         <footer>
           <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
           <Insta texto="@drameiryannepinheiro" />
-          <p className="credito">Desenvolvido por <a href="https://www.instagram.com/winicius.dev/" target="_blank" rel="noopener">Winicius.dev</a></p>
+          <Credito />
       </footer>
       </div>
     </div>

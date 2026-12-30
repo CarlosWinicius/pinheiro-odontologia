@@ -1,6 +1,7 @@
 import logo from "@/assets/logo-escuro.webp";
 import estudio from "@/assets/abertura-celular-900.webp";
 import retrato720 from "@/assets/retrato-720.webp";
+import Credito from "./Credito";
 import Insta from "./Insta";
 import { CIDADES, CRO, MAPA, ROSTO, SORRISO, TELEFONE, whatsapp, type Item } from "@/dados";
 
@@ -83,7 +84,7 @@ export default function B() {
         <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
         <p>WhatsApp {TELEFONE}</p>
         <Insta texto="@drameiryannepinheiro" />
-        <p className="credito">Desenvolvido por <a href="https://www.instagram.com/winicius.dev/" target="_blank" rel="noopener">Winicius.dev</a></p>
+        <Credito />
       </footer>
       <a className="fixo botao" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
     </>
