@@ -51,12 +51,16 @@ h1 span { display: block; margin-top: .8rem; font: 400 clamp(1.25rem, 2.35vw, 2.
 footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; padding: 2.5rem max(var(--lado), calc(50vw - 36rem)); background: var(--tinta); color: var(--papel); }
 footer img { width: 11rem; height: auto; }
 
+@media (max-width: 1200px) {
+  .capa img { object-position: 52% 0; }
+}
+
 @media (max-width: 899px) {
   header { padding: 1.75rem 2rem 0; }
   header img { width: 9.5rem; }
   header nav { display: none; }
   .capa { height: auto; min-height: 0; padding: 4.75rem 0 2.5rem; }
-  .capa picture { height: 22rem; }
+  .capa picture { height: clamp(22rem, 78vw, 44rem); }
   .capa img { object-position: 50% 0; mask-image: linear-gradient(to top, transparent, #000 30%, #000 88%, transparent); }
   .capa::after { inset: .75rem; }
   .capa-texto { position: relative; left: 0; bottom: 0; width: auto; margin-top: -4.5rem; padding: 0 2rem; }
