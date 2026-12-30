@@ -4,6 +4,7 @@ import abertura1600 from "@/assets/abertura-1600.webp";
 import abertura2600 from "@/assets/abertura-2600.webp";
 import aberturaCelular from "@/assets/abertura-celular-900.webp";
 import consultorio from "@/assets/consultorio-988.webp";
+import Casos from "./Casos";
 import Credito from "./Credito";
 import Insta from "./Insta";
 import { CIDADES, CRO, INSTAGRAM, MAPA, ROSTO, SORRISO, whatsapp } from "@/dados";
@@ -15,6 +16,7 @@ export default function A() {
         <img src={logo} alt="Dra. Meiryanne Pinheiro" width={640} height={159} />
         <nav aria-label="Seções">
           <a href="#rosto">Harmonização</a>
+          <a href="#casos">Antes e depois</a>
           <a href="#sorriso">Odontologia</a>
           <a href="#onde">Onde atende</a>
         </nav>
@@ -50,6 +52,8 @@ export default function A() {
           <ul>{ROSTO.map((i) => <li key={i.nome}><b>{i.nome}</b><span>{i.explicacao}</span></li>)}</ul>
           <p>Indicação, riscos, duração e cuidados são conversados na avaliação.</p>
         </section>
+
+        <Casos />
 
         <section id="sorriso" className="sorriso">
           <h2>Para o sorriso</h2>

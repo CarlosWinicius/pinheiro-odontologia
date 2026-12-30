@@ -83,3 +83,25 @@ header .insta { margin-left: auto; min-width: 2.75rem; justify-content: center; 
 
 .credito { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .6rem; flex-basis: 100%; max-width: none; font-size: 1rem; }
 .credito a { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; text-decoration: underline; text-underline-offset: .3em; }
+
+/* Antes e depois */
+.par { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
+.par img { display: block; width: 100%; height: auto; }
+.par figcaption { padding-top: .5rem; font-size: 1rem; }
+.casos { padding: clamp(4rem, 8vw, 7rem) max(var(--lado), calc(50vw - 36rem)); background: #e6dacd; }
+.casos h2 { font-style: italic; }
+.casos > p { max-width: 36rem; margin-top: 1rem; }
+.casos-lista { display: grid; gap: clamp(3rem, 6vw, 5rem); margin-top: 3rem; }
+.casos article { display: grid; grid-template-columns: 7fr 4fr; gap: clamp(1.5rem, 4vw, 4rem); align-items: end; }
+.casos article:nth-child(even) { grid-template-columns: 4fr 7fr; }
+.casos article:nth-child(even) .par { order: 1; }
+.caso-texto { padding-bottom: 2rem; }
+.casos h3 { font-size: 2.25rem; line-height: 1.1; margin-bottom: .5rem; }
+@media (max-width: 899px) {
+  .casos article, .casos article:nth-child(even) { grid-template-columns: 1fr; gap: 1rem; }
+  .casos article:nth-child(even) .par { order: 0; }
+  .caso-texto { padding-bottom: 0; }
+}
+header nav a { white-space: nowrap; }
+@media (max-width: 1399px) { header nav a[href="#casos"] { display: none; } }
+@media (max-width: 1099px) { header nav { display: none; } }

@@ -2,6 +2,7 @@ import logoClaro from "@/assets/logo-claro.webp";
 import perfil640 from "@/assets/perfil-640.webp";
 import perfil1600 from "@/assets/perfil-1600.webp";
 import consultorio from "@/assets/consultorio-988.webp";
+import Casos from "./Casos";
 import Credito from "./Credito";
 import Insta from "./Insta";
 import { CIDADES, CRO, MAPA, ROSTO, SORRISO, whatsapp } from "@/dados";
@@ -37,6 +38,8 @@ export default function C() {
             <ul className="lista">{ROSTO.map((i) => <li key={i.nome}><b>{i.nome}</b><span>{i.explicacao}</span></li>)}</ul>
             <p>Na avaliação, pergunte sobre indicação, riscos, duração e cuidados.</p>
           </section>
+
+          <Casos />
 
           <section>
             <h2>Odontologia</h2>

@@ -1,6 +1,7 @@
 import logo from "@/assets/logo-escuro.webp";
 import estudio from "@/assets/abertura-celular-900.webp";
 import retrato720 from "@/assets/retrato-720.webp";
+import Casos from "./Casos";
 import Credito from "./Credito";
 import Insta from "./Insta";
 import { CIDADES, CRO, MAPA, ROSTO, SORRISO, TELEFONE, whatsapp, type Item } from "@/dados";
@@ -26,6 +27,7 @@ export default function B() {
         <img src={logo} alt="Dra. Meiryanne Pinheiro" width={640} height={159} />
         <nav aria-label="Seções">
           <a href="#tratamentos">Tratamentos</a>
+          <a href="#casos">Antes e depois</a>
           <a href="#consulta">A consulta</a>
           <a href="#enderecos">Endereços</a>
         </nav>
@@ -54,6 +56,8 @@ export default function B() {
             <Lista titulo="Dentes" itens={SORRISO} />
           </div>
         </section>
+
+        <Casos />
 
         <section id="consulta" className="consulta">
           <img src={retrato720} alt="Retrato da Dra. Meiryanne Pinheiro" width={720} height={981} loading="lazy" />

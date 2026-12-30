@@ -60,3 +60,13 @@ footer { padding-block: 2.5rem; font-size: 1.0625rem; }
 
 .credito { display: flex; flex-wrap: wrap; align-items: center; gap: 0 .6rem; flex-basis: 100%; max-width: none; font-size: 1rem; }
 .credito a { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; text-decoration: underline; text-underline-offset: .3em; }
+
+/* Antes e depois */
+.par { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
+.par img { display: block; width: 100%; height: auto; }
+.par figcaption { padding-top: .5rem; font-size: 1rem; }
+.casos-lista { display: grid; gap: 3.5rem; margin-top: 2.25rem; }
+.par figcaption { color: var(--rosado); }
+.caso-texto { margin-top: 1rem; }
+.casos h3 { font-size: 1.5rem; font-weight: 500; }
+.caso-texto p { color: #d9cdc4; }
