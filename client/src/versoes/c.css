@@ -49,3 +49,11 @@ footer { padding-block: 2.5rem; font-size: 1.0625rem; }
   .lista li { grid-template-columns: 1fr; gap: .1rem; }
   .cidades li > a { font-size: 1.75rem; }
 }
+
+/* Instagram */
+.acoes { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
+.insta { display: inline-flex; align-items: center; gap: .55rem; min-height: 2.75rem; font-weight: 500; }
+.insta svg { flex: none; }
+.insta:hover { text-decoration: underline; text-underline-offset: .3em; }
+.coluna .acoes { margin-top: 2rem; }
+.acoes .botao { margin-top: 0; }

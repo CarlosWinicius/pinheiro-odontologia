@@ -4,6 +4,7 @@ import abertura1600 from "@/assets/abertura-1600.webp";
 import abertura2600 from "@/assets/abertura-2600.webp";
 import aberturaCelular from "@/assets/abertura-celular-900.webp";
 import consultorio from "@/assets/consultorio-988.webp";
+import Insta from "./Insta";
 import { CIDADES, CRO, INSTAGRAM, MAPA, ROSTO, SORRISO, whatsapp } from "@/dados";
 
 export default function A() {
@@ -16,6 +17,7 @@ export default function A() {
           <a href="#sorriso">Odontologia</a>
           <a href="#onde">Onde atende</a>
         </nav>
+        <Insta />
       </header>
       <main>
         <section className="capa">
@@ -26,7 +28,10 @@ export default function A() {
           <div className="capa-texto">
             <h1><em>Harmonização</em> <span>sem exageros</span></h1>
             <p>Dra. Meiryanne Pinheiro, cirurgiã-dentista em Arcoverde, Caruaru e Camaragibe. {CRO}.</p>
-            <a className="botao" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+            <div className="acoes">
+              <a className="botao" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+              <Insta texto="Ver no Instagram" />
+            </div>
           </div>
         </section>
 
@@ -66,7 +71,7 @@ export default function A() {
       <footer>
         <img src={logoClaro} alt="" width={640} height={159} loading="lazy" />
         <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
-        <a href={INSTAGRAM} target="_blank" rel="noopener">@drameiryannepinheiro</a>
+        <Insta texto="@drameiryannepinheiro" />
       </footer>
     </>
   );

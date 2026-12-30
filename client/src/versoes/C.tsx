@@ -2,7 +2,8 @@ import logoClaro from "@/assets/logo-claro.webp";
 import perfil640 from "@/assets/perfil-640.webp";
 import perfil1600 from "@/assets/perfil-1600.webp";
 import consultorio from "@/assets/consultorio-988.webp";
-import { CIDADES, CRO, INSTAGRAM, MAPA, ROSTO, SORRISO, whatsapp } from "@/dados";
+import Insta from "./Insta";
+import { CIDADES, CRO, MAPA, ROSTO, SORRISO, whatsapp } from "@/dados";
 
 export default function C() {
   return (
@@ -16,7 +17,10 @@ export default function C() {
           <section className="inicio">
             <h1>Harmonização e odontologia sem exageros</h1>
             <p>Sou a Dra. Meiryanne Pinheiro, cirurgiã-dentista. Atendo em Arcoverde, Caruaru e Camaragibe.</p>
-            <a className="botao" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+            <div className="acoes">
+              <a className="botao" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+              <Insta texto="Ver no Instagram" />
+            </div>
             <p className="cro">{CRO}</p>
           </section>
 
@@ -52,7 +56,7 @@ export default function C() {
         </main>
         <footer>
           <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
-          <a href={INSTAGRAM} target="_blank" rel="noopener">@drameiryannepinheiro</a>
+          <Insta texto="@drameiryannepinheiro" />
         </footer>
       </div>
     </div>

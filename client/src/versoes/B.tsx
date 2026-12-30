@@ -2,7 +2,8 @@ import logo from "@/assets/logo-escuro.webp";
 import sala600 from "@/assets/sala-600.webp";
 import sala880 from "@/assets/sala-880.webp";
 import retrato720 from "@/assets/retrato-720.webp";
-import { CIDADES, CRO, INSTAGRAM, MAPA, ROSTO, SORRISO, TELEFONE, whatsapp, type Item } from "@/dados";
+import Insta from "./Insta";
+import { CIDADES, CRO, MAPA, ROSTO, SORRISO, TELEFONE, whatsapp, type Item } from "@/dados";
 
 function Lista({ titulo, itens }: { titulo: string; itens: Item[] }) {
   return (
@@ -28,6 +29,7 @@ export default function B() {
           <a href="#consulta">A consulta</a>
           <a href="#enderecos">Endereços</a>
         </nav>
+        <Insta />
         <a className="botao" href={whatsapp()} target="_blank" rel="noopener">Agendar</a>
       </header>
       <main>
@@ -35,7 +37,10 @@ export default function B() {
           <div>
             <h1>Harmonização facial e odontologia sem exageros</h1>
             <p>Consultas com a Dra. Meiryanne Pinheiro, cirurgiã-dentista, em Arcoverde, Caruaru e Camaragibe.</p>
-            <a className="botao grande" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+            <div className="acoes">
+              <a className="botao grande" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+              <Insta texto="Ver no Instagram" />
+            </div>
             <small>{CRO}. Atendimento com hora marcada.</small>
           </div>
           <img src={sala880} srcSet={`${sala600} 600w, ${sala880} 880w`} sizes="(max-width: 799px) 100vw, 45vw" alt="Dra. Meiryanne no consultório, de vestido vinho" width={880} height={908} fetchPriority="high" />
@@ -78,7 +83,7 @@ export default function B() {
       <footer>
         <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
         <p>WhatsApp {TELEFONE}</p>
-        <a href={INSTAGRAM} target="_blank" rel="noopener">Instagram @drameiryannepinheiro</a>
+        <Insta texto="@drameiryannepinheiro" />
       </footer>
       <a className="fixo botao" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
     </>
