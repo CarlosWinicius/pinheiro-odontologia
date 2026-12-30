@@ -7,9 +7,10 @@ Para ver no computador (Node 20 ou mais novo):
 
 Depois abra http://localhost:5000.
 
-- Textos, tratamentos, cidades e links: `client/src/conteudo.ts`
-- Página: `client/src/pages/Home.tsx`
-- Cores e layout: `client/src/index.css`
+- Página principal (versão A): `client/src/versoes/A.tsx` e `a.css`
+- Outras propostas: `/versao-b/` e `/versao-c/`, em `client/src/versoes/`
+- Tratamentos, cidades, telefone e links: `client/src/dados.ts`
+- Casos de antes e depois: `client/src/versoes/Casos.tsx`
 - Fotos originais e arquivos da marca: `attached_assets/`
 
 `npm run build` gera o site pronto em `dist/public`.

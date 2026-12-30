@@ -29,8 +29,8 @@ export default function A() {
             <img src={abertura2600} srcSet={`${abertura1600} 1600w, ${abertura2600} 2600w`} sizes="100vw" alt="Dra. Meiryanne Pinheiro sentada, de blazer bege" width={2600} height={1398} fetchPriority="high" />
           </picture>
           <div className="capa-texto">
-            <h1><em>Harmonização</em> <span>sem exageros</span></h1>
-            <p>Dra. Meiryanne Pinheiro, cirurgiã-dentista em Arcoverde, Caruaru e Camaragibe. {CRO}.</p>
+            <h1><strong>Dra. Meiryanne Pinheiro</strong> <em>Harmonização facial</em> <span>e odontologia sem exageros</span></h1>
+            <p>Cirurgiã-dentista em Arcoverde, Caruaru e Camaragibe. {CRO}.</p>
             <div className="acoes">
               <a className="botao" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
               <Insta texto="Ver no Instagram" />
