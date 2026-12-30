@@ -72,6 +72,7 @@ export default function A() {
         <img src={logoClaro} alt="" width={640} height={159} loading="lazy" />
         <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
         <Insta texto="@drameiryannepinheiro" />
+        <p className="credito">Desenvolvido por <a href="https://www.instagram.com/winicius.dev/" target="_blank" rel="noopener">Winicius.dev</a></p>
       </footer>
     </>
   );

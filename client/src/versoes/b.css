@@ -84,3 +84,7 @@ header .insta { min-width: 2.75rem; justify-content: center; }
 header { gap: 1.5rem; }
 @media (max-width: 799px) { header { gap: .5rem; } header .insta { margin-left: auto; } }
 @media (max-width: 379px) { header { gap: .25rem; } header img { width: 7.75rem; } header .botao { padding-inline: 1rem; } }
+
+.credito { flex-basis: 100%; font-size: 1rem; }
+.credito a { display: inline-block; padding-block: .5rem; text-decoration: underline; text-underline-offset: .3em; }
+@media (max-width: 799px) { .credito { flex-basis: auto; } }

@@ -57,3 +57,6 @@ footer { padding-block: 2.5rem; font-size: 1.0625rem; }
 .insta:hover { text-decoration: underline; text-underline-offset: .3em; }
 .coluna .acoes { margin-top: 2rem; }
 .acoes .botao { margin-top: 0; }
+
+.credito { flex-basis: 100%; font-size: 1rem; }
+.credito a { display: inline-block; padding-block: .5rem; text-decoration: underline; text-underline-offset: .3em; }

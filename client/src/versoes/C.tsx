@@ -57,7 +57,8 @@ export default function C() {
         <footer>
           <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
           <Insta texto="@drameiryannepinheiro" />
-        </footer>
+          <p className="credito">Desenvolvido por <a href="https://www.instagram.com/winicius.dev/" target="_blank" rel="noopener">Winicius.dev</a></p>
+      </footer>
       </div>
     </div>
   );

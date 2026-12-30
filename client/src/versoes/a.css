@@ -80,3 +80,6 @@ footer img { width: 11rem; height: auto; }
 .insta svg { flex: none; }
 .insta:hover { text-decoration: underline; text-underline-offset: .3em; }
 header .insta { margin-left: auto; min-width: 2.75rem; justify-content: center; }
+
+.credito { flex-basis: 100%; font-size: 1rem; }
+.credito a { display: inline-block; padding-block: .5rem; text-decoration: underline; text-underline-offset: .3em; }

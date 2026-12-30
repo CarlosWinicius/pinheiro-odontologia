@@ -84,6 +84,7 @@ export default function B() {
         <p>Meiryanne Pinheiro, cirurgiã-dentista, {CRO}</p>
         <p>WhatsApp {TELEFONE}</p>
         <Insta texto="@drameiryannepinheiro" />
+        <p className="credito">Desenvolvido por <a href="https://www.instagram.com/winicius.dev/" target="_blank" rel="noopener">Winicius.dev</a></p>
       </footer>
       <a className="fixo botao" href={whatsapp()} target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
     </>
