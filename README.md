@@ -7,8 +7,8 @@ Para ver no computador (Node 20 ou mais novo):
 
 Depois abra http://localhost:5000.
 
-- Página principal (versão A): `client/src/versoes/A.tsx` e `a.css`
-- Outras propostas: `/versao-b/` e `/versao-c/`, em `client/src/versoes/`
+- Página: `client/src/versoes/A.tsx` e `a.css`
+- `/versao-a/`, `/versao-b/` e `/versao-c/` só redirecionam para a página principal
 - Tratamentos, cidades, telefone e links: `client/src/dados.ts`
 - Casos de antes e depois: `client/src/versoes/Casos.tsx`
 - Fotos originais e arquivos da marca: `attached_assets/`
